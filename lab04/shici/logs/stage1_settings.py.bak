@@ -1,0 +1,20 @@
+# Scrapy settings for shici project
+
+BOT_NAME = "shici"
+
+SPIDER_MODULES = ["shici.spiders"]
+NEWSPIDER_MODULE = "shici.spiders"
+
+ADDONS = {}
+
+# 教材练习站沿用配置：仅用于本次课堂指定站点，不作为其他网站采集的通用设置。
+ROBOTSTXT_OBEY = False
+
+CONCURRENT_REQUESTS_PER_DOMAIN = 1
+DOWNLOAD_DELAY = 1
+
+# 前三个阶段不连接 MySQL，避免数据库问题影响页面分析。
+ITEM_PIPELINES = {}
+
+LOG_LEVEL = "INFO"
+FEED_EXPORT_ENCODING = "utf-8"
